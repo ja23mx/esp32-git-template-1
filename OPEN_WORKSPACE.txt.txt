@@ -1,0 +1,3 @@
+Para trabajar con este proyecto en Visual Studio Code, abre el archivo `.code-workspace` ubicado en la carpeta esp32-firmware/ correspondiente del proyecto.
+
+Este archivo configura el entorno de trabajo y las carpetas necesarias para el desarrollo.
