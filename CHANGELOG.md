@@ -97,4 +97,4 @@ El formato está basado en [Keep a Changelog](https://keepachangelog.com/), y es
 
 Mantenido por: [@ja23mx](https://github.com/ja23mx)
 
-Última actualización: 2025-01-11
+Última actualización: 2025-10-11

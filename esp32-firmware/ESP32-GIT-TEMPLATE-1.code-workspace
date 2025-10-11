@@ -19,10 +19,6 @@
 		{
 			"name": "📄 Documentación",
 			"path": "../docs"
-		},
-		{
-			"name": "🗂️ Meta",
-			"path": "../meta"
 		}
 	],
 	"settings": {

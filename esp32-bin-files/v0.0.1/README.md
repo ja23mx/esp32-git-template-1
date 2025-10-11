@@ -88,9 +88,11 @@ Ninguno reportado en esta versión.
 
 ## 🔗 Enlaces Relacionados
 
-- Changelog completo del proyecto
-- Documentación técnica
-- Issues y bugs
+## 🔗 Enlaces Relacionados
+
+- [Changelog completo del proyecto](../../CHANGELOG.md)
+- [Documentación técnica](../../esp32-firmware/docs/README.md)
+- [Issues y bugs](https://github.com/ja23mx/esp32-git-template-1/issues)
 
 ---
 

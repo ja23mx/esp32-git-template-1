@@ -45,13 +45,12 @@ con estructura organizada para código fuente, documentación y distribución de
     /fuentes/        - Enlaces a documentos editables (Drive/OneDrive) 
     /publicados/     - PDFs finales (solo en releases)
 
-/meta/               - Archivos de configuración y documentación general
-    CHANGELOG.md     - Historial de cambios del proyecto
-    LICENSE          - Licencia del proyecto
-    README.md        - Documentación general del proyecto
 
 .gitignore           - Configuración de exclusión para Git
 
+CHANGELOG.md         - Historial de cambios del proyecto
+LICENSE              - Licencia del proyecto
+README.md            - Documentación general del proyecto
 OPEN_WORKSPACE.txt   - Indicación para abrir workspace
 
 ```
