@@ -26,7 +26,11 @@ esp32-bin-files/**/*.bin
 # Toda la carpeta dev-test se ignora (binarios de prueba no se suben a Git)
 esp32-bin-files/dev-test/
 
-
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # ============================================================================
 # SISTEMA OPERATIVO - Archivos generados por Windows, macOS y Linux
